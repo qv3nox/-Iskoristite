@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <title>Novogodisnji pokloni</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #fff);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    h1 { color: #d63384; }
+    .buttons { display: flex; flex-direction: column; gap: 8px; }
+    .gift-button {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      background: #ff69b4;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .gift-button:hover { background: #e055a1; }
+    .gift-text {
+      font-size: 15px;
+      line-height: 1.6;
+      background: #fff0f6;
+      border-radius: 12px;
+      padding: 14px;
+      margin-top: 20px;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>✨ Dobrodosli! Pripremila sam posebnu ponudu za vas! 🎁 Izaberite svoj jedinstveni poklon, napravite screenshot i iskoristite ga! Savrsen nacin da obradujete sebe i unesete malo pozitivne energije. Kliknite na dugme i otvorite svoje iznenadenje sada! 🎉✨</h1>
+
+  <div class="buttons">
+    <button class="gift-button" onclick="openGift(1)">Poklon 1</button>
+    <button class="gift-button" onclick="openGift(2)">Poklon 2</button>
+    <button class="gift-button" onclick="openGift(3)">Poklon 3</button>
+    <button class="gift-button" onclick="openGift(4)">Poklon 4</button>
+    <button class="gift-button" onclick="openGift(5)">Poklon 5</button>
+    <button class="gift-button" onclick="openGift(6)">Poklon 6</button>
+  </div>
+
+  <div id="gift-text" class="gift-text"></div>
+</div>
+
+<script>
+const gifts = {
+  1: "📌 Dupla zarada\nDobijate ekskluzivan poklon — mogucnost da udete u posao zajedno sa mnom i ostvarite duplu zaradu.\nTo znaci da se vasa standardna dobit mnozi x1.5 i donosi vam mnogo veci rezultat sa istom pocetnom sumom.",
+
+  2: "📌 Pristup strategiji «Premium-prinos»\nPocinjete sa premium strategijom — minimalni ulaz i visok potencijal profita.\nPoklon vam daje pristup jacoj strategiji koja ubrzava rast kapitala.\nMinimalni iznos ostaje isti. 🥇",
+
+  3: "📌 +30% na depozit\nSistem vam automatski dodaje +30% na iznos koji uplatite.\nUplacujete svoju sumu, a sistem dodaje jos 30% bonusa — vas depozit odmah raste.\nUlaz ispod minimalnog iznosa nije moguc. 🚀",
+
+  4: "📌 Novcani bonus +300…+400$\nBirate iznos za pocetak, a nakon 2 sata dobijate profit + dodatni bonus od 300 do 400 dolara.\nOvo je direktan novcani poklon koji se automatski dodaje vasem rezultatu.\nUlaz ispod minimalnog iznosa nije dozvoljen. 💰✨",
+
+  5: "📌 Ubrzani start + brzi rast\nDobijate pristup ubrzanom startu — vasa prva zarada stize mnogo brze nego inace.\nSistem skracuje vrijeme cekanja i rezultat vidite ranije.",
+
+  6: "📌 +20% na vase naredne tri investicije\nDobijate pojacan bonus — na vase sljedece tri investicije dodajem +20% na profit.\nTo znaci da ce sve tri transakcije donijeti veci prinos.\nDa biste aktivirali poklon, prva investicija mora biti uradena danas.\nBonus se automatski primjenjuje na naredne tri transakcije."
+};
+
+function openGift(num) {
+  document.getElementById("gift-text").innerText = gifts[num];
+}
+</script>
+
+</body>
+</html>
